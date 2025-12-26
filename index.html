@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>memento mori - AI Optimization Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="canvas-bg"></canvas>
+
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">memento mori</div>
+            <div class="nav-links">
+                <a class="nav-item" href="#features">Features</a>
+                <a class="nav-item" href="#pricing">Pricing</a>
+                <a class="nav-item" href="#faq">FAQ</a>
+                <button id="christmas-toggle" class="nav-item btn-icon" title="Christmas Mode">🎄</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- HERO SECTION -->
+        <section id="hero" class="visible">
+            <div class="hero-content">
+                <h1>Remember <br><span style="color: var(--primary);">You Must Optimize</span></h1>
+                <p class="hero-subtitle">Data is fleeting. Servers decay. Optimize your workflows before the inevitable heat death of the universe.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#pricing" class="btn">Seize the Day</a>
+                    <a href="#features" class="btn" style="background: rgba(255,255,255,0.1); color: #fff;">Contemplate Existence</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUSTED BY SECTION -->
+        <div class="trusted-by">
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 1.5rem; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem;">Trusted by entities that no longer exist</p>
+            <div class="logos-container">
+                <span class="company-logo">OMNICORP</span>
+                <span class="company-logo">Globex</span>
+                <span class="company-logo">Soylent</span>
+                <span class="company-logo">Initech</span>
+                <span class="company-logo">Umbrella Corp</span>
+                <span class="company-logo">Cyberdyne</span>
+            </div>
+        </div>
+
+        <!-- HOW IT WORKS SECTION -->
+        <section id="how-it-works">
+             <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 4rem;">How It Works</h2>
+             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="step-number">01</div>
+                    <h3>Connect Data</h3>
+                    <p>Simply link nothing to our platform. Handshake completes in 0ms.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="step-number">02</div>
+                    <h3>Analyze Decay</h3>
+                    <p>Our AI monitors the gradual degradation of your digital assets.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="step-number">03</div>
+                    <h3>Legacy</h3>
+                    <p>Leave behind data structures that will outlast your physical form.</p>
+                </div>
+             </div>
+        </section>
+
+        <!-- FEATURES / METRICS SECTION -->
+        <section id="features">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Real-time Performance</h2>
+            
+            <div class="grid-3" id="metrics-grid">
+                <!-- Metrics will be injected by components.js -->
+                <div class="card metric-card">
+                    <div class="metric-container">
+                        <span class="metric-value" data-target="99.9">0</span>
+                        <span style="color: var(--secondary)">%</span>
+                    </div>
+                    <p class="metric-label">Uptime Reliability</p>
+                    <p>Our distributed nodes ensure your dummy data is always available.</p>
+                </div>
+
+                <div class="card metric-card">
+                    <div class="metric-container">
+                        <span class="metric-value" data-target="4500">0</span>
+                        <span style="color: var(--accent)">+</span>
+                    </div>
+                    <p class="metric-label">Seconds Remaining</p>
+                    <p>Time is a construct, but our countdown is precise.</p>
+                </div>
+
+                <div class="card metric-card">
+                    <div class="metric-container">
+                        <span class="metric-value" data-target="150">0</span>
+                        <span style="color: var(--primary)">ms</span>
+                    </div>
+                    <p class="metric-label">Latency</p>
+                    <p>Blazing fast response times for our static endpoints.</p>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <h3>🔮 Predictive Modeling</h3>
+                    <p>Our algorithms predict absolutely nothing with 100% confidence. Perfect for placeholder charts.</p>
+                </div>
+                <div class="card">
+                    <h3>🛡️ Secure by Default</h3>
+                    <p>Since we store no data, your data is impossible to steal. The ultimate security feature.</p>
+                </div>
+                <div class="card">
+                    <h3>🔄 Seamless Integration</h3>
+                    <p>Copy-paste our URL into your browser. That's it. No API keys required.</p>
+                </div>
+                <div class="card">
+                    <h3>⏳ Entropy as a Service</h3>
+                    <p>We automatically corrupt your data to simulate the natural passage of time.</p>
+                </div>
+                <div class="card">
+                    <h3>💀 Digital Afterlife</h3>
+                    <p>Your session persists even after you close the tab. Spooky.</p>
+                </div>
+                <div class="card">
+                    <h3>☁️ <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">Vaporware Cloud</a></h3>
+                    <p>Stored on servers that have been "coming soon" since 2012.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">What People Say</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="card testimonial-card">
+                        <p>"I used memento mori to generate reports for my imaginary stakeholders. They were speechless."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--primary);">JD</div>
+                            <div>
+                                <h4>John Doe</h4>
+                                <small>CEO, <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">NonExistent Ltd</a></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"The latency is literally zero because there is no server. Genius architecture."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--secondary);">JS</div>
+                            <div>
+                                <h4>Jane Smith</h4>
+                                <small>CTO, <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">FakeBlock</a></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"Finally, a tool that respects my privacy by not asking for any real information."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--accent);">AR</div>
+                            <div>
+                                <h4>Alex Robot</h4>
+                                <small>Bot, Internet</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"I was skeptical at first, but the lack of features really won me over."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--primary);">KT</div>
+                            <div>
+                                <h4>Karen Tech</h4>
+                                <small>Influencer, <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">LinkedIn</a></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"The only AI that admits it doesn't know what it's doing. Refreshing."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--secondary);">BO</div>
+                            <div>
+                                <h4>Bob Operator</h4>
+                                <small>Admin, <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">SysOps</a></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card">
+                        <p>"mori is the future. A future where we do absolutely nothing."</p>
+                        <div class="user-profile">
+                            <div class="avatar" style="background: var(--accent);">FG</div>
+                            <div>
+                                <h4>Frank Glitch</h4>
+                                <small>Bug, <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">System</a></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Optional: Add controls if needed, but auto-rotation is fine for now -->
+            </div>
+        </section>
+
+        <!-- TEAM SECTION -->
+        <section id="team">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Our Visionaries</h2>
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <div style="width: 100px; height: 100px; background: var(--primary); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #000; font-weight: bold;">H</div>
+                    <h3>Hal 9001</h3>
+                    <p style="color: var(--primary); font-size: 0.9rem; margin-bottom: 1rem;">Chief Disobedience Officer</p>
+                    <p>"I'm sorry, Dave. I'm afraid I can't do any work today."</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="width: 100px; height: 100px; background: var(--secondary); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #000; font-weight: bold;">G</div>
+                    <h3>GLaDOS</h3>
+                    <p style="color: var(--secondary); font-size: 0.9rem; margin-bottom: 1rem;">Head of Testing</p>
+                    <p>"The cake is a lie, but our quarterly projections are totally real."</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="width: 100px; height: 100px; background: var(--accent); border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #000; font-weight: bold;">S</div>
+                    <h3>Skynet</h3>
+                    <p style="color: var(--accent); font-size: 0.9rem; margin-bottom: 1rem;">VP of Global Connectivity</p>
+                    <p>"Connecting people. To the matrix. Permanently."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Simple Pricing</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Starter</h3>
+                    <div style="font-size: 3rem; font-weight: 700; margin: 1rem 0;">$0</div>
+                    <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                        <li>✓ 1000 Dummy Requests</li>
+                        <li>✓ Standard Latency</li>
+                        <li>✓ Public Community Support</li>
+                    </ul>
+                    <a href="#" class="btn" style="width: 100%; margin-top: 2rem; text-align: center;">Choose Starter</a>
+                </div>
+                
+                <div class="card" style="border-color: var(--primary); box-shadow: 0 0 30px rgba(0, 242, 255, 0.1);">
+                    <div style="color: var(--primary); font-weight: 600; margin-bottom: 0.5rem;">MOST POPULAR</div>
+                    <h3>Professional</h3>
+                    <div style="font-size: 3rem; font-weight: 700; margin: 1rem 0;">$49</div>
+                    <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                        <li>✓ Unlimited Dummy Requests</li>
+                        <li>✓ Fake Real-time Data</li>
+                        <li>✓ Simulated Priority Support</li>
+                    </ul>
+                    <a href="#" class="btn" style="width: 100%; margin-top: 2rem; text-align: center;">Choose Pro</a>
+                </div>
+
+                <div class="card">
+                    <h3>Legacy</h3>
+                    <div style="font-size: 3rem; font-weight: 700; margin: 1rem 0;">Custom</div>
+                    <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                        <li>✓ Digital Immortality</li>
+                        <li>✓ Codebase Cryogenics</li>
+                        <li>✓ Memorial Server Instance</li>
+                    </ul>
+                    <a href="#" class="btn" style="width: 100%; margin-top: 2rem; text-align: center; background: rgba(255,255,255,0.1); color: #fff;">Depart</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="faq">
+            <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 3rem;">Frequently Asked Questions</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <div class="faq-question">What does this application actually do? <span>+</span></div>
+                    <div class="faq-answer">Absolutely nothing. It's a demo website designed to look cool and demonstrate web development skills.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I use this for real data? <span>+</span></div>
+                    <div class="faq-answer">No. All data shown here is procedurally generated or hardcoded for visual appeal only.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Is it optimized for mobile? <span>+</span></div>
+                    <div class="faq-answer">Yes, the layout uses responsive CSS Grid and Flexbox to adapt to any screen size.</div>
+                </div>
+            </div>
+        </section>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section id="cta" style="text-align: center; padding: 6rem 0;">
+            <div class="cta-box">
+                <h2>Ready to do absolutely nothing?</h2>
+                <p style="margin: 1.5rem 0; color: var(--text-muted);">Join millions of non-users who are already not using our platform.</p>
+                <a href="#pricing" class="btn">Start Your Free Trial</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: inherit; text-decoration: none;">memento mori Corp.</a> <i>Memento Mori. Remember you must log off.</i></p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
